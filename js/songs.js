@@ -1,6 +1,6 @@
 // Five original theme songs — full original lyrics + music production brief.
-// Audio files are NOT supplied here (no fake playback). Add audio/<world>-vocal.mp3,
-// audio/<world>-instrumental.mp3 and audio/<world>-preview.mp3 later from the music generator.
+// No fake playback. The full vocal songs live in audio/ with their own titles (see audio/README.txt);
+// the player also accepts audio/<world>-vocal.mp3, -instrumental.mp3 and -preview.mp3 if added later.
 window.FW_SONGS = {
   kenooz: {
     titleAr: "BETWEEN THE STARS — بين النجوم", titleEn: "BETWEEN THE STARS",

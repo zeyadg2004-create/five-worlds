@@ -69,7 +69,7 @@
 - **Once unlocked stays accessible:** الشهور/الغرف/المفاتيح المحفوظة تبقى بعد فتحها؛ لا يُقفل المحتوى الأساسي أبدًا.
 - **خمسة مفاتيح مستقلة:** KEY 01 الحب (kenooz) · KEY 02 الاكتشاف (reem) · KEY 03 الحكمة (amima) · KEY 04 المغامرة (fatima) · KEY 05 الامتنان (mom) — لكل واحد شروط حقيقية محفوظة ومكافأة ونهاية.
 - **البحث المتقدم** عبر كل الأنواع + **توصيات** + **مستويات صعوبة** + **حفظ تلقائي** + **نسخ احتياطي** + **وضع القراءة/الطباعة** + **مركز مساعدة** (الإعدادات + المتطلبات).
-- **الصوت اختياري:** لا تشغيل تلقائي؛ مشغّل موسيقى لكل عالم (vocal/instrumental/preview) يتحقق من `audio/<world>-<track>.mp3`، وإن لم يوجد الملف يقول ذلك بصراحة ويعرض الكلمات والموجز الإنتاجي. مُستوى الصوت/الكتم محفوظان.
+- **الصوت اختياري:** لا تشغيل تلقائي؛ مشغّل موسيقى لكل عالم (vocal/instrumental/preview). الأغاني الخمس الكاملة موجودة في `audio/` بأسمائها (مثل `audio/kenooz-between-the-stars.mp3`) والمشغّل يجدها أولًا ثم يتحقق من `audio/<world>-<track>.mp3`، وإن لم يوجد الملف يقول ذلك بصراحة ويعرض الكلمات والموجز الإنتاجي. مُستوى الصوت/الكتم محفوظان.
 - **الأغاني الخمس:** `js/songs.js` — كلمات أصلية كاملة + موجز إنتاجي (BPM/مقام/آلات/بنية/إخراج صوتي/ماستر) للعناوين المطلوبة: BETWEEN THE STARS · BEYOND THE HORIZON · A WORLD TO DISCOVER · THE ADVENTURE BEGINS · HOME IS IN YOUR HEART.
 - **PWA:** `manifest.webmanifest` (أيقونات SVG data URI) + `sw.js` (تخزين كل الملفات) + شارة حالة «متصل/غير متصل».
 - **الوصولية:** skip link، aria، تركيز واضح، Esc يغلق النوافذ، تقليل الحركة (إعداد + media query)، تكبير الخط 100–130%، safe-area لآيفون.
@@ -84,7 +84,7 @@ FiveWorlds/
 ├── js/engine.js             ← المحرك المشترك (كل المناطق والميزات)
 ├── js/songs.js              ← الأغاني الخمس (كلمات + موجز إنتاجي)
 ├── js/content/*.js          ← 2500 عنصر/عالم + worlds-meta.js
-├── audio/README.txt         ← أماكن ملفات الصوت (تُضاف لاحقًا)
+├── audio/                   ← الأغاني الخمس الكاملة + README.txt
 ├── manifest.webmanifest, sw.js
 ├── tools/build-content.mjs, tools/banks/*.mjs, tools/PLAN.md
 ├── tests/qa.mjs, tests/dom-smoke.mjs, tests/*-report.json

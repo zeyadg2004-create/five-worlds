@@ -1,9 +1,14 @@
-Audio placeholders for the five original theme songs.
-No audio files are bundled yet. The player checks for:
-  audio/kenooz-vocal.mp3, audio/kenooz-instrumental.mp3, audio/kenooz-preview.mp3
-  audio/reem-vocal.mp3, audio/reem-instrumental.mp3, audio/reem-preview.mp3
-  audio/amima-vocal.mp3, audio/amima-instrumental.mp3, audio/amima-preview.mp3
-  audio/fatima-vocal.mp3, audio/fatima-instrumental.mp3, audio/fatima-preview.mp3
-  audio/mom-vocal.mp3, audio/mom-instrumental.mp3, audio/mom-preview.mp3
-Until those files exist, the music player says so plainly and shows the full lyrics + production brief.
+Audio files for the five original theme songs.
+
+The full vocal songs are bundled here with their own titles:
+  audio/kenooz-between-the-stars.mp3
+  audio/reem-beyond-the-horizon.mp3
+  audio/amima-a-world-to-discover.mp3
+  audio/fatima-the-adventure-begins.mp3
+  audio/mom-home-is-in-your-heart.mp3
+
+The player checks those files first (vocal track), then falls back to:
+  audio/<world>-vocal.mp3, audio/<world>-instrumental.mp3, audio/<world>-preview.mp3
+for kenooz, reem, amima, fatima, mom. Instrumental and preview files are not bundled yet;
+choosing them says so plainly and shows the full lyrics + production brief.
 Never autoplays. Volume/mute preferences are remembered in localStorage.

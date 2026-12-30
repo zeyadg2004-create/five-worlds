@@ -144,7 +144,10 @@ for (const w of WORLDS) {
 }
 const expectedTitles = { kenooz: 'BETWEEN THE STARS', reem: 'BEYOND THE HORIZON', amima: 'A WORLD TO DISCOVER', fatima: 'THE ADVENTURE BEGINS', mom: 'HOME IS IN YOUR HEART' };
 test('songs', 'exact required titles', WORLDS.every((w) => SONGS[w].titleEn === expectedTitles[w]));
-test('songs', 'audio placeholders not faked (no audio files bundled)', !fs.existsSync(path.join(ROOT, 'audio')) || fs.readdirSync(path.join(ROOT, 'audio')).filter((f) => /\.(mp3|wav|ogg)$/i.test(f)).length === 0);
+const EXPECTED_AUDIO = { kenooz: 'kenooz-between-the-stars.mp3', reem: 'reem-beyond-the-horizon.mp3', amima: 'amima-a-world-to-discover.mp3', fatima: 'fatima-the-adventure-begins.mp3', mom: 'mom-home-is-in-your-heart.mp3' };
+test('songs', 'five full songs bundled in audio/', WORLDS.every((w) => fs.existsSync(path.join(ROOT, 'audio', EXPECTED_AUDIO[w]))));
+const engineSrc = read('js/engine.js');
+test('songs', 'engine maps each world to its bundled song file', WORLDS.every((w) => engineSrc.includes(EXPECTED_AUDIO[w])));
 // PWA
 const manifest = JSON.parse(read('manifest.webmanifest'));
 test('pwa', 'manifest has 192 + 512 data-URI SVG icons', manifest.icons.length === 2 && manifest.icons.every((i) => i.src.startsWith('data:image/svg+xml')));

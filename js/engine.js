@@ -15,6 +15,14 @@
     [9, 'الاكتشاف', 'Discovery'], [10, 'الامتنان', 'Gratitude'], [11, 'الذاكرة', 'Memory'], [12, 'الختام الكبير', 'The Grand Finale']
   ];
   var WORLDS = ['kenooz', 'reem', 'amima', 'fatima', 'mom'];
+  // Supplied audio files use their own titles; the player accepts these first, then audio/<world>-<track>.mp3.
+  var AUDIO_FILES = {
+    kenooz: 'audio/kenooz-between-the-stars.mp3',
+    reem: 'audio/reem-beyond-the-horizon.mp3',
+    amima: 'audio/amima-a-world-to-discover.mp3',
+    fatima: 'audio/fatima-the-adventure-begins.mp3',
+    mom: 'audio/mom-home-is-in-your-heart.mp3'
+  };
 
   // ---------- pure helpers ----------
   function pad(n, w) { return String(n).padStart(w || 2, '0'); }
@@ -1504,25 +1512,58 @@
     SONG = (global.FW_SONGS || {})[W.meta.id] || null;
     if (!SONG) { body.appendChild(h('p', {}, t('لا توجد أغنية لهذا العالم.', 'No song for this world.'))); openModal(t('الموسيقى', 'Music'), body); return; }
     body.appendChild(h('h3', {}, t(SONG.titleAr, SONG.titleEn)));
-    body.appendChild(h('p', { class: 'muted small' }, t('أغنية أصلية — الكلمات + الموجز الإنتاجي. ملفات الصوت تُضاف لاحقًا من المولّد الموسيقي.', 'Original song — lyrics + production brief. Audio files will be added later by the music generator.')));
-    var status = h('p', { class: 'muted small', role: 'status' }, t('الحالة: لم يُرفع ملف صوتي بعد (لا يوجد تشغيل وهمي).', 'Status: no audio file supplied yet (no fake playback).'));
+    body.appendChild(h('p', { class: 'muted small' }, t('أغنية أصلية — الكلمات والموجز الإنتاجي والنسخة الصوتية الكاملة.', 'Original song — lyrics, production brief and the full vocal track.')));
+    var status = h('p', { class: 'muted small', role: 'status' }, t('اختر النسخة واضغط تشغيل (لا يوجد تشغيل تلقائي).', 'Pick a version and press Play (never autoplays).'));
     var trackSel = h('select', { class: 'input small', 'aria-label': t('نسخة الأغنية', 'Track version') }, h('option', { value: 'vocal' }, t('نسخة صوتية', 'Vocal')), h('option', { value: 'instrumental' }, t('نسخة موسيقية', 'Instrumental')), h('option', { value: 'preview' }, t('مقطع تجريبي', 'Preview')));
     var playBtn = h('button', { class: 'btn small primary' }, t('تشغيل', 'Play'));
     var vol = h('input', { type: 'range', min: '0', max: '1', step: '0.05', value: String(S.musicVolume), 'aria-label': t('مستوى الصوت', 'Volume') });
     var muteBtn = h('button', { class: 'btn small ghost' }, S.musicMuted ? t('إلغاء الكتم', 'Unmute') : t('كتم', 'Mute'));
     var progress = h('progress', { class: 'music-progress', max: '100', value: '0' });
-    function setSrc() {
-      var src = 'audio/' + W.meta.id + '-' + trackSel.value + '.mp3';
-      if (!audioEl) { audioEl = new Audio(); audioEl.addEventListener('loadedmetadata', function () { status.textContent = t('جاهز: ', 'Ready: ') + src; }); audioEl.addEventListener('error', function () { status.textContent = t('ملف الصوت غير موجود بعد (audio/', 'Audio file not supplied yet (audio/') + W.meta.id + '-' + trackSel.value + '.mp3). ' + t('الكلمات والموجز متاحان بالأسفل.', 'Lyrics and brief are below.'); }); audioEl.addEventListener('timeupdate', function () { if (audioEl.duration) progress.value = String(Math.round(audioEl.currentTime / audioEl.duration * 100)); }); audioEl.addEventListener('ended', function () { playBtn.textContent = t('تشغيل', 'Play'); }); }
+    var candidates = []; var candidateIdx = 0; var wantPlay = false;
+    function audioCandidates(track) {
+      var list = [];
+      if (track === 'vocal' && AUDIO_FILES[W.meta.id]) list.push(AUDIO_FILES[W.meta.id]);
+      var std = 'audio/' + W.meta.id + '-' + track + '.mp3';
+      if (list.indexOf(std) === -1) list.push(std);
+      return list;
+    }
+    function currentSrc() { return candidates[candidateIdx] || ''; }
+    function markPlaying() { playBtn.textContent = t('إيقاف مؤقت', 'Pause'); }
+    function markStopped() { playBtn.textContent = t('تشغيل', 'Play'); }
+    function loadCandidate() {
       try { audioEl.pause(); } catch (e) {}
-      audioEl.src = src; audioEl.volume = S.musicVolume; audioEl.muted = !!S.musicMuted;
-      status.textContent = t('جارٍ التحقق من الملف: ', 'Checking file: ') + src;
+      audioEl.src = currentSrc(); audioEl.volume = S.musicVolume; audioEl.muted = !!S.musicMuted;
+      progress.value = '0';
+      status.textContent = t('جارٍ التحقق من الملف: ', 'Checking file: ') + currentSrc();
       try { audioEl.load(); } catch (e) {}
     }
+    function advanceOrFail(idx) {
+      if (idx !== candidateIdx) return;
+      if (candidateIdx + 1 < candidates.length) {
+        candidateIdx++; loadCandidate();
+        if (wantPlay) { audioEl.play().then(markPlaying).catch(function () { advanceOrFail(candidateIdx); }); }
+        return;
+      }
+      wantPlay = false; markStopped();
+      status.textContent = t('ملف الصوت غير متوفر لهذه النسخة (', 'Audio file not supplied for this version (') + candidates.join(' / ') + '). ' + t('النسخة الصوتية الكاملة متاحة، والكلمات والموجز بالأسفل.', 'The full vocal track is available; lyrics and brief are below.');
+    }
+    function setSrc() {
+      candidates = audioCandidates(trackSel.value); candidateIdx = 0; wantPlay = false;
+      if (!audioEl) {
+        audioEl = new Audio();
+        audioEl.addEventListener('loadedmetadata', function () { status.textContent = t('جاهز: ', 'Ready: ') + currentSrc(); });
+        audioEl.addEventListener('error', function () { advanceOrFail(candidateIdx); });
+        audioEl.addEventListener('timeupdate', function () { if (audioEl.duration) progress.value = String(Math.round(audioEl.currentTime / audioEl.duration * 100)); });
+        audioEl.addEventListener('ended', function () { wantPlay = false; markStopped(); progress.value = '0'; });
+      }
+      loadCandidate();
+    }
     playBtn.addEventListener('click', function () {
+      if (audioEl && !audioEl.paused && !audioEl.ended) { audioEl.pause(); wantPlay = false; markStopped(); return; }
       if (!audioEl || !audioEl.src) setSrc();
+      wantPlay = true;
       if (!S.musicMuted) audioEl.muted = false;
-      audioEl.play().then(function () { playBtn.textContent = t('إيقاف مؤقت', 'Pause'); }).catch(function () { status.textContent = t('لا يوجد ملف صوتي بعد — الكلمات والموجز متاحان.', 'No audio file yet — lyrics and brief are available.'); playBtn.textContent = t('تشغيل', 'Play'); });
+      audioEl.play().then(markPlaying).catch(function () { advanceOrFail(candidateIdx); });
     });
     trackSel.addEventListener('change', setSrc);
     vol.addEventListener('input', function () { S.musicVolume = parseFloat(vol.value); if (audioEl) audioEl.volume = S.musicVolume; save(); });

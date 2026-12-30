@@ -1,5 +1,5 @@
 // Five Worlds service worker — offline cache (cache-first, network fallback).
-const CACHE = 'fiveworlds-v1';
+const CACHE = 'fiveworlds-v2';
 const ASSETS = [
   'index.html', 'kenooz.html', 'reem.html', 'amima.html', 'fatima.html', 'mom.html',
   'css/base.css', 'js/engine.js', 'js/songs.js',
