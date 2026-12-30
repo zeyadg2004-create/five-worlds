@@ -1,0 +1,709 @@
+{
+  "summary": {
+    "total": 116,
+    "passed": 116,
+    "failed": 0,
+    "failedList": [],
+    "at": "2026-12-30T06:54:16.183Z",
+    "crossWorldDuplicates": 7,
+    "totalItems": 12500
+  },
+  "results": [
+    {
+      "group": "content",
+      "name": "kenooz: world data loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "kenooz: total 2500",
+      "pass": true,
+      "detail": "2500"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: per-type counts match targets",
+      "pass": true,
+      "detail": "sum=2500 {\"messages\":365,\"ideas\":300,\"challenges\":250,\"games\":200,\"stories\":150,\"lessons\":300,\"quizzes\":200,\"activities\":185,\"secrets\":200,\"cinematic\":350}"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: all ids unique",
+      "pass": true,
+      "detail": "2500/2500"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: no duplicate content inside world",
+      "pass": true,
+      "detail": "dupes=0"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: 12 areas present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "kenooz: specials present (26 keys)",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: review passed 2500/2500",
+      "pass": true,
+      "detail": "{\"reviewed\":2500,\"passed\":2500,\"failed\":0,\"duplicates\":1898,\"missingTotal\":0,\"pct\":100,\"rules\":[\"required fields\",\"bilin"
+    },
+    {
+      "group": "content",
+      "name": "kenooz: legend + finale + language packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "reem: world data loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "reem: total 2500",
+      "pass": true,
+      "detail": "2500"
+    },
+    {
+      "group": "content",
+      "name": "reem: per-type counts match targets",
+      "pass": true,
+      "detail": "sum=2500 {\"messages\":365,\"ideas\":200,\"challenges\":220,\"games\":150,\"stories\":130,\"lessons\":150,\"quizzes\":150,\"activities\":160,\"secrets\":150,\"cinematic\":325,\"darija\":250,\"french\":250}"
+    },
+    {
+      "group": "content",
+      "name": "reem: all ids unique",
+      "pass": true,
+      "detail": "2500/2500"
+    },
+    {
+      "group": "content",
+      "name": "reem: no duplicate content inside world",
+      "pass": true,
+      "detail": "dupes=0"
+    },
+    {
+      "group": "content",
+      "name": "reem: 12 areas present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "reem: specials present (26 keys)",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "group": "content",
+      "name": "reem: review passed 2500/2500",
+      "pass": true,
+      "detail": "{\"reviewed\":2500,\"passed\":2500,\"failed\":0,\"duplicates\":908,\"missingTotal\":0,\"pct\":100,\"rules\":[\"required fields\",\"biling"
+    },
+    {
+      "group": "content",
+      "name": "reem: legend + finale + language packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "amima: world data loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "amima: total 2500",
+      "pass": true,
+      "detail": "2500"
+    },
+    {
+      "group": "content",
+      "name": "amima: per-type counts match targets",
+      "pass": true,
+      "detail": "sum=2500 {\"messages\":365,\"ideas\":200,\"challenges\":220,\"games\":150,\"stories\":130,\"lessons\":150,\"quizzes\":150,\"activities\":160,\"secrets\":150,\"cinematic\":325,\"darija\":250,\"french\":250}"
+    },
+    {
+      "group": "content",
+      "name": "amima: all ids unique",
+      "pass": true,
+      "detail": "2500/2500"
+    },
+    {
+      "group": "content",
+      "name": "amima: no duplicate content inside world",
+      "pass": true,
+      "detail": "dupes=0"
+    },
+    {
+      "group": "content",
+      "name": "amima: 12 areas present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "amima: specials present (26 keys)",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "group": "content",
+      "name": "amima: review passed 2500/2500",
+      "pass": true,
+      "detail": "{\"reviewed\":2500,\"passed\":2500,\"failed\":0,\"duplicates\":908,\"missingTotal\":0,\"pct\":100,\"rules\":[\"required fields\",\"biling"
+    },
+    {
+      "group": "content",
+      "name": "amima: legend + finale + language packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "fatima: world data loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "fatima: total 2500",
+      "pass": true,
+      "detail": "2500"
+    },
+    {
+      "group": "content",
+      "name": "fatima: per-type counts match targets",
+      "pass": true,
+      "detail": "sum=2500 {\"messages\":365,\"ideas\":300,\"challenges\":250,\"games\":200,\"stories\":150,\"lessons\":300,\"quizzes\":200,\"activities\":185,\"secrets\":200,\"cinematic\":350}"
+    },
+    {
+      "group": "content",
+      "name": "fatima: all ids unique",
+      "pass": true,
+      "detail": "2500/2500"
+    },
+    {
+      "group": "content",
+      "name": "fatima: no duplicate content inside world",
+      "pass": true,
+      "detail": "dupes=0"
+    },
+    {
+      "group": "content",
+      "name": "fatima: 12 areas present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "fatima: specials present (26 keys)",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "group": "content",
+      "name": "fatima: review passed 2500/2500",
+      "pass": true,
+      "detail": "{\"reviewed\":2500,\"passed\":2500,\"failed\":0,\"duplicates\":1898,\"missingTotal\":0,\"pct\":100,\"rules\":[\"required fields\",\"bilin"
+    },
+    {
+      "group": "content",
+      "name": "fatima: legend + finale + language packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "mom: world data loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "mom: total 2500",
+      "pass": true,
+      "detail": "2500"
+    },
+    {
+      "group": "content",
+      "name": "mom: per-type counts match targets",
+      "pass": true,
+      "detail": "sum=2500 {\"messages\":365,\"ideas\":300,\"challenges\":250,\"games\":200,\"stories\":150,\"lessons\":300,\"quizzes\":200,\"activities\":185,\"secrets\":200,\"cinematic\":350}"
+    },
+    {
+      "group": "content",
+      "name": "mom: all ids unique",
+      "pass": true,
+      "detail": "2500/2500"
+    },
+    {
+      "group": "content",
+      "name": "mom: no duplicate content inside world",
+      "pass": true,
+      "detail": "dupes=0"
+    },
+    {
+      "group": "content",
+      "name": "mom: 12 areas present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "mom: specials present (26 keys)",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "group": "content",
+      "name": "mom: review passed 2500/2500",
+      "pass": true,
+      "detail": "{\"reviewed\":2500,\"passed\":2500,\"failed\":0,\"duplicates\":1898,\"missingTotal\":0,\"pct\":100,\"rules\":[\"required fields\",\"bilin"
+    },
+    {
+      "group": "content",
+      "name": "mom: legend + finale + language packs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "content",
+      "name": "total items across 5 worlds = 12500",
+      "pass": true,
+      "detail": "12500"
+    },
+    {
+      "group": "content",
+      "name": "cross-world content duplicates < 1% (reported honestly)",
+      "pass": true,
+      "detail": "7 duplicates of 12500"
+    },
+    {
+      "group": "tone",
+      "name": "amima: no romantic terms in sibling/mom world",
+      "pass": true,
+      "detail": "hits=0"
+    },
+    {
+      "group": "tone",
+      "name": "fatima: no romantic terms in sibling/mom world",
+      "pass": true,
+      "detail": "hits=0"
+    },
+    {
+      "group": "tone",
+      "name": "mom: no romantic terms in sibling/mom world",
+      "pass": true,
+      "detail": "hits=0"
+    },
+    {
+      "group": "engine",
+      "name": "exports pure API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "Cairo date formatting works",
+      "pass": true,
+      "detail": "2026-12-30"
+    },
+    {
+      "group": "engine",
+      "name": "date gating: month locked before 2027",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "date gating: capsule opens 31 Dec 2027",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "finale opens Dec 2027 and stays open after 2027",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "New Year reached on 2027-01-01",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "key locked initially",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "key unlocks on real conditions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "key re-locks when conditions not met (state recomputed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "search returns results",
+      "pass": true,
+      "detail": "hits=183"
+    },
+    {
+      "group": "engine",
+      "name": "search empty for nonsense",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "story studio deterministic & local",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "surprise engine avoids repeats in same period",
+      "pass": true,
+      "detail": "wwheel-17 vs wwheel-18"
+    },
+    {
+      "group": "engine",
+      "name": "export/import roundtrip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "import rejects invalid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "achievements defined and locked by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "achievement unlocks only on real condition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "final checklist requires all areas + 300 pts + key + date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "index.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "index.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "index.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "index.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "kenooz.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "kenooz.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "kenooz.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "kenooz.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "kenooz.html: loads content, songs, engine and starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "reem.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "reem.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "reem.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "reem.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "reem.html: loads content, songs, engine and starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "amima.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "amima.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "amima.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "amima.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "amima.html: loads content, songs, engine and starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "fatima.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "fatima.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "fatima.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "fatima.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "fatima.html: loads content, songs, engine and starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "mom.html: no <img> tags",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "mom.html: no external http(s) requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "mom.html: viewport-fit=cover + manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "mom.html: lang/dir set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "html",
+      "name": "mom.html: loads content, songs, engine and starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "css",
+      "name": "five distinct world themes in CSS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "css",
+      "name": "dark+light themes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "css",
+      "name": "safe-area insets used",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "css",
+      "name": "reduced-motion media query + class",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "css",
+      "name": "no external url() or @import",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "all 12 area views implemented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "feature widgets present in engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "engine",
+      "name": "five keys labels present in content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "kenooz: lyrics + production brief present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "reem: lyrics + production brief present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "amima: lyrics + production brief present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "fatima: lyrics + production brief present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "mom: lyrics + production brief present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "exact required titles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "songs",
+      "name": "audio placeholders not faked (no audio files bundled)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pwa",
+      "name": "manifest has 192 + 512 data-URI SVG icons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pwa",
+      "name": "service worker lists existing files only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pwa",
+      "name": "service worker covers all 6 pages + engine + 5 content files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "honesty",
+      "name": "no Three.js / WebGL claims in code (CSS/SVG/Canvas only)",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

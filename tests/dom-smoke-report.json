@@ -1,0 +1,91 @@
+{
+  "worlds": {
+    "kenooz": {
+      "areas": {
+        "welcome": "ok",
+        "map": "ok",
+        "library": "ok",
+        "academy": "ok",
+        "games": "ok",
+        "lab": "ok",
+        "story": "ok",
+        "garden": "ok",
+        "calendar": "ok",
+        "secret": "ok",
+        "memories": "ok",
+        "finale": "ok"
+      },
+      "errors": 0
+    },
+    "reem": {
+      "areas": {
+        "welcome": "ok",
+        "map": "ok",
+        "library": "ok",
+        "academy": "ok",
+        "games": "ok",
+        "lab": "ok",
+        "story": "ok",
+        "garden": "ok",
+        "calendar": "ok",
+        "secret": "ok",
+        "memories": "ok",
+        "finale": "ok"
+      },
+      "errors": 0
+    },
+    "amima": {
+      "areas": {
+        "welcome": "ok",
+        "map": "ok",
+        "library": "ok",
+        "academy": "ok",
+        "games": "ok",
+        "lab": "ok",
+        "story": "ok",
+        "garden": "ok",
+        "calendar": "ok",
+        "secret": "ok",
+        "memories": "ok",
+        "finale": "ok"
+      },
+      "errors": 0
+    },
+    "fatima": {
+      "areas": {
+        "welcome": "ok",
+        "map": "ok",
+        "library": "ok",
+        "academy": "ok",
+        "games": "ok",
+        "lab": "ok",
+        "story": "ok",
+        "garden": "ok",
+        "calendar": "ok",
+        "secret": "ok",
+        "memories": "ok",
+        "finale": "ok"
+      },
+      "errors": 0
+    },
+    "mom": {
+      "areas": {
+        "welcome": "ok",
+        "map": "ok",
+        "library": "ok",
+        "academy": "ok",
+        "games": "ok",
+        "lab": "ok",
+        "story": "ok",
+        "garden": "ok",
+        "calendar": "ok",
+        "secret": "ok",
+        "memories": "ok",
+        "finale": "ok"
+      },
+      "errors": 0
+    }
+  },
+  "errors": [],
+  "clicks": 660
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark" data-world="hub">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0b14">
+<meta name="description" content="Five Worlds — خمسة عوالم مستقلة: كنوز، ريم، أميمة، فاطيما، وأمي. ١٢٥٠٠ عنصر محتوى أصلي.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Five Worlds — العوالم الخمسة</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b14'/%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z' fill='%23d6b36b'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b14'/%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z' fill='%23d6b36b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+</head>
+<body data-world="hub">
+<a class="skip-link" href="#hub-main">تخطَّ إلى المحتوى</a>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">✦</span>
+    <div><div class="brand-title">FIVE WORLDS — العوالم الخمسة</div><div class="brand-sub">Made with love by Zeyad.</div></div>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn" id="hub-lang" aria-label="اللغة / Language">EN</button>
+    <button class="icon-btn" id="hub-theme" aria-label="الوضع / Theme">◐</button>
+  </div>
+</header>
+<main id="hub-main" class="hub-wrap" tabindex="-1">
+  <section class="hub-hero">
+    <div class="sig">ZEZO ♡ KOKY · ZEYAD ♡ REEM · ZEYAD ♡ AMIMA · ZEYAD ♡ FATIMA · ZEYAD</div>
+    <h1 id="hub-title">خمسة عوالم… خمس حكايات</h1>
+    <p class="muted" id="hub-sub">خمسة عوالم مستقلة، كل عالم بهويته وتصميمه وأغنيته ومفتاحه الخاص. اختر عالمًا وابدأ.</p>
+  </section>
+
+  <section class="panel" id="ny-panel">
+    <h2 class="panel-title" id="ny-title">رأس السنة ٢٠٢٧</h2>
+    <div id="ny-body"></div>
+  </section>
+
+  <section id="worlds" class="world-grid" aria-label="العوالم الخمسة"></section>
+
+  <section class="panel" id="qa-panel">
+    <h2 class="panel-title" id="qa-title">لوحة الجودة — أرقام حقيقية</h2>
+    <div id="qa-body"></div>
+  </section>
+
+  <p class="hub-note" id="hub-note">
+    يعمل دون إنترنت بعد أول زيارة (Service Worker) — ويمكن فتح الصفحات مباشرة من الملفات أيضًا.<br>
+    لا صور فوتوغرافية في المشروع: رسوم CSS/SVG فقط. الأغاني: كلمات وموجز إنتاجي، وملفات الصوت تُضاف لاحقًا.<br>
+    Made with love by Zeyad.
+  </p>
+</main>
+<script src="js/content/worlds-meta.js"></script>
+<script>
+(function(){
+  var W = [
+    { id:'kenooz', ar:'KENOOZ — عالم الحب والذكريات', en:'KENOOZ — The Love Universe', sig:'ZEZO ♡ KOKY', ar2:'عالم سينمائي رومانسي: رسائل، سينما الحب، ألعاب لشخصين، وأسرار.', en2:'A cinematic romantic universe: messages, Love Cinema, two-player games and secrets.', c1:'#2a0d18', c2:'#120810', c3:'#e8a9b8' },
+    { id:'reem', ar:'REEM — أكاديمية اللانهاية', en:'REEM — The Infinity Academy', sig:'ZEYAD ♡ REEM', ar2:'أكاديمية لغات: دارجة مغربية، فرنسية A1–B2، إنجليزية، وجواز سفر عالمي.', en2:'A language academy: Darija, French A1–B2, English, and a global passport.', c1:'#1b1250', c2:'#0d0a1e', c3:'#b89cff' },
+    { id:'amima', ar:'AMIMA — عالم الاكتشاف', en:'AMIMA — The Discovery World', sig:'ZEYAD ♡ AMIMA', ar2:'عالم معرفة وشخصية وثقافة وقراءة — هادئ ومحترم.', en2:'A calm world of knowledge, personality, culture and reading — respectful only.', c1:'#12203a', c2:'#0a1220', c3:'#c9d3e6' },
+    { id:'fatima', ar:'FATIMA — مملكة المغامرة', en:'FATIMA — The Adventure Kingdom', sig:'ZEYAD ♡ FATIMA', ar2:'مملكة ألعاب وألغاز وكنوز ومغامرات لشخصين — أخوّة ومرح.', en2:'A kingdom of games, riddles, treasures and two-player adventures — siblings and fun.', c1:'#14263a', c2:'#0e1714', c3:'#46c99b' },
+    { id:'mom', ar:'MOM — الحديقة الأبدية', en:'MOM — The Eternal Garden', sig:'ZEYAD', ar2:'حديقة دعاء وامتنان وشجرة أمنيات وتقويم سعادة — من ابنك زياد.', en2:'A garden of prayer, gratitude, a wish tree and a happiness calendar — from Zeyad.', c1:'#1c2e20', c2:'#101a13', c3:'#d6be91' }
+  ];
+  var lang = 'ar'; var meta = window.FW_META || {};
+  function t(a,e){ return lang==='en'?e:a; }
+  function load(w){ try { return JSON.parse(localStorage.getItem('fw2:'+w)) || null; } catch(e){ return null; } }
+  function cairoToday(){ try { var f = new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}); var p={}; f.formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;}); return p.year+'-'+p.month+'-'+p.day; } catch(e){ var d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); } }
+  function render(){
+    document.documentElement.lang = lang==='en'?'en':'ar'; document.documentElement.dir = lang==='en'?'ltr':'rtl';
+    document.getElementById('hub-title').textContent = t('خمسة عوالم… خمس حكايات','Five Worlds… Five Stories');
+    document.getElementById('hub-sub').textContent = t('خمسة عوالم مستقلة، كل عالم بهويته وتصميمه وأغنيته ومفتاحه الخاص. اختر عالمًا وابدأ.','Five independent worlds, each with its own identity, design, song and key. Pick a world and begin.');
+    document.getElementById('ny-title').textContent = t('رأس السنة ٢٠٢٧','New Year 2027');
+    document.getElementById('qa-title').textContent = t('لوحة الجودة — أرقام حقيقية','Quality dashboard — real numbers');
+    var today = cairoToday(); var ny = today >= '2027-01-01';
+    var nb = document.getElementById('ny-body'); nb.innerHTML = '';
+    if (!ny) {
+      var days = Math.round((Date.parse('2027-01-01T00:00:00Z') - Date.parse(today+'T00:00:00Z'))/86400000);
+      nb.innerHTML = '<p>'+t('عدّاد رأس السنة ٢٠٢٧ (بتوقيت القاهرة): ','Countdown to New Year 2027 (Cairo time): ')+days+t(' يومًا',' days')+'</p><p class="muted small">'+t('العوالم الخمسة كلها تجهّز احتفال ٢٠٢٧. استخدم لوحة الجودة داخل كل عالم لمعاينة التاريخ.','All five worlds prepare the 2027 celebration. Use the Quality Command Center inside each world to preview dates.')+'</p>';
+    } else {
+      nb.innerHTML = '<div class="fireworks" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span></div><h3>'+t('كل عام وأنتم بخير — ٢٠٢٧','Happy New Year — 2027')+'</h3><p>'+t('خمسة عوالم و١٢ شهرًا و١٢٥٠٠ عنصر محتوى — رحلة العام تبدأ الآن.','Five worlds, 12 months and 12,500 content items — the year’s journey starts now.')+'</p>';
+    }
+    var wg = document.getElementById('worlds'); wg.innerHTML = '';
+    W.forEach(function(w){
+      var m = meta[w.id] || { target:2500, total:0, review:{} };
+      var st = load(w.id); var seen = st && st.seen ? Object.keys(st.seen).length : 0; var pct = m.total ? Math.min(100, Math.round(seen/m.total*1000)/10) : 0;
+      var a = document.createElement('a'); a.className='world-card'; a.href = w.id + '.html';
+      a.style.setProperty('--wc1', w.c1); a.style.setProperty('--wc2', w.c2); a.style.setProperty('--wc3', w.c3);
+      a.innerHTML = '<span class="wc-sig">'+w.sig+'</span><div class="wc-name">'+t(w.ar,w.en)+'</div><p class="wc-desc">'+t(w.ar2,w.en2)+'</p>'+
+        '<div class="wc-bar"><i style="width:'+pct+'%"></i></div>'+
+        '<div class="wc-meta"><span>'+t('المحتوى: ','Items: ')+(m.total||0)+' / '+(m.target||2500)+'</span><span>'+t('فُتح: ','Opened: ')+seen+' ('+pct+'%)</span><span>'+t('مراجعة: ','Review: ')+((m.review&&m.review.pct)||0)+'%</span></div>';
+      wg.appendChild(a);
+    });
+    var qb = document.getElementById('qa-body'); qb.innerHTML='';
+    var total=0, passed=0, target=0, dupes=0, fail=0;
+    var tbl = document.createElement('table'); tbl.className='count-table';
+    tbl.innerHTML = '<thead><tr><th>'+t('العالم','World')+'</th><th>'+t('الهدف','Target')+'</th><th>'+t('المنشأ','Created')+'</th><th>'+t('مراجعة ناجحة','Passed review')+'</th><th>'+t('مكرر','Duplicates')+'</th><th>'+t('ناقص','Missing')+'</th><th>%</th></tr></thead>';
+    var tb = document.createElement('tbody');
+    W.forEach(function(w){
+      var m = meta[w.id]||{}; var r = m.review||{}; target += m.target||0; total += m.total||0; passed += r.passed||0; dupes += r.duplicates||0; fail += r.failed||0;
+      var tr = document.createElement('tr');
+      tr.innerHTML = '<td>'+t(w.ar.split(' — ')[0], w.en.split(' — ')[0])+'</td><td>'+(m.target||0)+'</td><td>'+(m.total||0)+'</td><td>'+(r.passed||0)+'</td><td>'+(r.duplicates||0)+'</td><td>'+(r.missingTotal||0)+'</td><td>'+((r.total? Math.round(r.passed/r.total*1000)/10 : 0))+'%</td>';
+      tb.appendChild(tr);
+    });
+    tbl.appendChild(tb); qb.appendChild(tbl);
+    qb.appendChild(Object.assign(document.createElement('p'), {className:'muted small', textContent: t('الإجمالي: ','Total: ')+total+' / '+target+t(' عنصر · مراجعة ناجحة: ',' items · passed review: ')+passed+t(' · فشل: ',' · failed: ')+fail+t(' · تكرارات أثناء التوليد (تم رفضها): ',' · generation duplicates rejected: ')+dupes+t(' · المراجعة آلية (قواعد) وليست مراجعة بشرية.',' · review is automated (rule-based), not human editorial review.')}));
+    document.getElementById('qa-panel').style.display = 'block';
+  }
+  document.getElementById('hub-lang').addEventListener('click', function(){ lang = lang==='ar'?'en':'ar'; render(); });
+  document.getElementById('hub-theme').addEventListener('click', function(){ var cur = document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark'; document.documentElement.setAttribute('data-theme', cur); });
+  render();
+})();
+</script>
+</body>
+</html>

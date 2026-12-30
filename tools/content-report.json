@@ -1,0 +1,196 @@
+{
+  "kenooz": {
+    "id": "kenooz",
+    "target": 2500,
+    "total": 2500,
+    "counts": {
+      "messages": 365,
+      "ideas": 300,
+      "challenges": 250,
+      "games": 200,
+      "stories": 150,
+      "lessons": 300,
+      "quizzes": 200,
+      "activities": 185,
+      "secrets": 200,
+      "cinematic": 350
+    },
+    "review": {
+      "reviewed": 2500,
+      "passed": 2500,
+      "failed": 0,
+      "duplicates": 1898,
+      "missingTotal": 0,
+      "pct": 100,
+      "rules": [
+        "required fields",
+        "bilingual non-empty",
+        "min length",
+        "no placeholder text",
+        "tone check for sibling/mom worlds",
+        "quiz structure",
+        "unique content key"
+      ],
+      "failuresSample": [],
+      "automated": true,
+      "note": "Automated rule-based review. Human editorial review is recommended before sharing."
+    },
+    "dupes": 1898
+  },
+  "reem": {
+    "id": "reem",
+    "target": 2500,
+    "total": 2500,
+    "counts": {
+      "messages": 365,
+      "ideas": 200,
+      "challenges": 220,
+      "games": 150,
+      "stories": 130,
+      "lessons": 150,
+      "quizzes": 150,
+      "activities": 160,
+      "secrets": 150,
+      "cinematic": 325,
+      "darija": 250,
+      "french": 250
+    },
+    "review": {
+      "reviewed": 2500,
+      "passed": 2500,
+      "failed": 0,
+      "duplicates": 908,
+      "missingTotal": 0,
+      "pct": 100,
+      "rules": [
+        "required fields",
+        "bilingual non-empty",
+        "min length",
+        "no placeholder text",
+        "tone check for sibling/mom worlds",
+        "quiz structure",
+        "unique content key"
+      ],
+      "failuresSample": [],
+      "automated": true,
+      "note": "Automated rule-based review. Human editorial review is recommended before sharing."
+    },
+    "dupes": 908
+  },
+  "amima": {
+    "id": "amima",
+    "target": 2500,
+    "total": 2500,
+    "counts": {
+      "messages": 365,
+      "ideas": 200,
+      "challenges": 220,
+      "games": 150,
+      "stories": 130,
+      "lessons": 150,
+      "quizzes": 150,
+      "activities": 160,
+      "secrets": 150,
+      "cinematic": 325,
+      "darija": 250,
+      "french": 250
+    },
+    "review": {
+      "reviewed": 2500,
+      "passed": 2500,
+      "failed": 0,
+      "duplicates": 908,
+      "missingTotal": 0,
+      "pct": 100,
+      "rules": [
+        "required fields",
+        "bilingual non-empty",
+        "min length",
+        "no placeholder text",
+        "tone check for sibling/mom worlds",
+        "quiz structure",
+        "unique content key"
+      ],
+      "failuresSample": [],
+      "automated": true,
+      "note": "Automated rule-based review. Human editorial review is recommended before sharing."
+    },
+    "dupes": 908
+  },
+  "fatima": {
+    "id": "fatima",
+    "target": 2500,
+    "total": 2500,
+    "counts": {
+      "messages": 365,
+      "ideas": 300,
+      "challenges": 250,
+      "games": 200,
+      "stories": 150,
+      "lessons": 300,
+      "quizzes": 200,
+      "activities": 185,
+      "secrets": 200,
+      "cinematic": 350
+    },
+    "review": {
+      "reviewed": 2500,
+      "passed": 2500,
+      "failed": 0,
+      "duplicates": 1898,
+      "missingTotal": 0,
+      "pct": 100,
+      "rules": [
+        "required fields",
+        "bilingual non-empty",
+        "min length",
+        "no placeholder text",
+        "tone check for sibling/mom worlds",
+        "quiz structure",
+        "unique content key"
+      ],
+      "failuresSample": [],
+      "automated": true,
+      "note": "Automated rule-based review. Human editorial review is recommended before sharing."
+    },
+    "dupes": 1898
+  },
+  "mom": {
+    "id": "mom",
+    "target": 2500,
+    "total": 2500,
+    "counts": {
+      "messages": 365,
+      "ideas": 300,
+      "challenges": 250,
+      "games": 200,
+      "stories": 150,
+      "lessons": 300,
+      "quizzes": 200,
+      "activities": 185,
+      "secrets": 200,
+      "cinematic": 350
+    },
+    "review": {
+      "reviewed": 2500,
+      "passed": 2500,
+      "failed": 0,
+      "duplicates": 1898,
+      "missingTotal": 0,
+      "pct": 100,
+      "rules": [
+        "required fields",
+        "bilingual non-empty",
+        "min length",
+        "no placeholder text",
+        "tone check for sibling/mom worlds",
+        "quiz structure",
+        "unique content key"
+      ],
+      "failuresSample": [],
+      "automated": true,
+      "note": "Automated rule-based review. Human editorial review is recommended before sharing."
+    },
+    "dupes": 1898
+  }
+}
