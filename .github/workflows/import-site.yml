@@ -1,0 +1,27 @@
+name: Import site from release asset
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract bundle
+        run: |
+          set -e
+          curl -fsSL -o /tmp/site.zip "https://github.com/zeyadg2004-create/five-worlds/releases/download/v1/fiveworlds.zip"
+          ls -la /tmp/site.zip
+          mkdir -p /tmp/site
+          unzip -q -o /tmp/site.zip -d /tmp/site
+          cp -r /tmp/site/. "$GITHUB_WORKSPACE/"
+          ls -la "$GITHUB_WORKSPACE"
+      - name: Commit and push
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -A
+          git commit -m "Import FiveWorlds site files (HTML, CSS, JS, content, audio)" || echo "nothing to commit"
+          git push origin HEAD:main
